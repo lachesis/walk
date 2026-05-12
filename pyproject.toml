@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "walk"
+version = "0.1.0"
+description = "Walkability scoring for addresses"
+requires-python = ">=3.10"
+dependencies = [
+    "geopy>=2.4",
+    "osmnx>=2.0",
+    "networkx>=3.0",
+    "requests>=2.31",
+    "click>=8.1",
+    "rich>=13.0",
+]
+
+[project.scripts]
+walk = "walk.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["walk*"]
